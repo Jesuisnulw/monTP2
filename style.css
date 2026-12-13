@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #170126;
+    color: #F1E5CC;
+    font-family: 'Lora', serif;
+}
+
+h1, h2, h3, h4 {
+    color: #D4AF37;
+    font-family: 'Cinzel', serif;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+header {
+    background-color: #301B46;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Navigation */
+#navigations {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+#navigations a {
+    text-decoration: none;
+    padding: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#navigations a:hover {
+    background-color: #D4AF37;
+    color: #170126;
+}
+
+section {
+    padding: 40px;
+    margin: 30px;
+    background-color: #301B46;
+    border-radius: 10px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #D4AF37;
+    margin: 15px auto;
+}
+
+section p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.grille-maisons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grille-maisons div {
+    text-align: center;
+    padding: 20px;
+    background-color: #170126;
+    border-radius: 10px;
+}
+
+.grille-maisons img {
+    height: 200px;
+    object-fit: contain;
+}
+
+.grille-maisons h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+caption {
+    font-size: 25px;
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #D4AF37;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #170126;
+}
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.galerie div {
+    text-align: center;
+    background-color: #170126;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.galerie img {
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.galerie img:hover {
+    transform: scale(1.05);
+}
+
+.galerie h3 {
+    margin-top: 15px;
+}
+
+.formulaire-inscription {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background-color: #170126;
+    border-radius: 10px;
+}
+
+.champ {
+    margin-bottom: 20px;
+}
+
+.champ label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.champ input, .champ select, .champ textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    background-color: #301B46;
+    color: #F1E5CC;
+}
+
+.formulaire-inscription button {
+    background-color: #D4AF37;
+    color: #170126;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulaire-inscription button:hover {
+    background-color: #F1E5CC;
+}
+
+footer {
+    background-color: #301B46;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3, footer h4 {
+    margin-bottom: 15px;
+}
+
+.sources {
+    margin-bottom: 25px;
+}
+
+.sources a {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.reseaux-sociaux {
+    margin-bottom: 25px;
+}
+
+.reseaux-sociaux a {
+    text-decoration: none;
+    font-size: 30px;
+    color: #D4AF37;
+    margin: 10px;
+}
+
+.reseaux-sociaux a:hover {
+    color: #F1E5CC;
+}
+
+#univers img {
+    height: 800px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+#univers iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: 10px;
+}

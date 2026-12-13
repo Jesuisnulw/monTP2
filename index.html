@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr-ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les secrets de Poudlard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Les secrets de Poudlard</h1>
+
+        <nav id="navigations">
+            <a href="#univers">L'univers magique</a>
+            <a href="#maisons">Les quatre maisons</a>
+            <a href="#personnages">Les personnages</a>
+            <a href="#formulaire">Deviens un sorcier</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="univers">
+            <h2>L'univers magique</h2>
+
+            <p>
+                Bienvenue dans l'univers magique de Harry Potter.
+                Découvrez Poudlard, une école de sorcellerie remplie
+                de mystères, de créatures fantastiques et de secrets.
+                Explorez les quatre maisons et rencontrez les
+                personnages emblématiques de cette aventure.
+            </p>
+
+            <img src="images/poudlard.jpg" alt="Le château de Poudlard">
+
+            <h3>Découvrez la magie en vidéo</h3>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/HgZZsnleZJQ"
+                title="Bande-annonce de Harry Potter" allowfullscreen>
+            </iframe>
+
+
+        </section>
+
+        <section id="maisons">
+            <h2>Les quatre maisons de Poudlard</h2>
+
+            <div class="grille-maisons">
+                <div>
+                    <img src="images/gryffondor.png" alt="Blason de Gryffondor">
+                    <h3>Gryffondor</h3>
+                    <p>Cette maison valorise le courage, la bravoure et la détermination.</p>
+                </div>
+
+                <div>
+                    <img src="images/serpentard.png" alt="Blason de Serpentard">
+                    <h3>Serpentard</h3>
+                    <p>Cette maison valorise l'ambition, la ruse et la détermination.</p>
+                </div>
+
+                <div>
+                    <img src="images/poufsouffle.png" alt="Blason de Poufsouffle">
+                    <h3>Poufsouffle</h3>
+                    <p>Cette maison valorise la loyauté, la patience et le travail.</p>
+                </div>
+
+                <div>
+                    <img src="images/serdaigle.png" alt="Blason de Serdaigle">
+                    <h3>Serdaigle</h3>
+                    <p>Cette maison valorise l'intelligence, la sagesse et la créativité.</p>
+                </div>
+            </div>
+
+            <table>
+                <caption>Comparaison des quatre maisons</caption>
+                <thead>
+                    <tr>
+                        <th>Maison</th>
+                        <th>Fondateur</th>
+                        <th>Animal</th>
+                        <th>Couleurs</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gryffondor</td>
+                        <td>Godric Gryffondor</td>
+                        <td>Lion</td>
+                        <td>Rouge et or</td>
+                    </tr>
+                    <tr>
+                        <td>Serpentard</td>
+                        <td>Salazar Serpentard</td>
+                        <td>Serpent</td>
+                        <td>Vert et argent</td>
+                    </tr>
+                    <tr>
+                        <td>Poufsouffle</td>
+                        <td>Helga Poufsouffle</td>
+                        <td>Blaireau</td>
+                        <td>Jaune et noir</td>
+                    </tr>
+                    <tr>
+                        <td>Serdaigle</td>
+                        <td>Rowena Serdaigle</td>
+                        <td>Aigle</td>
+                        <td>Bleu et bronze</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+
+        <section id="personnages">
+            <h2>Les personnages emblématiques</h2>
+
+            <div class="galerie">
+                <div>
+                    <img src="images/harry.jpg" alt="Harry Potter">
+                    <h3>Harry Potter</h3>
+                </div>
+
+                <div>
+                    <img src="images/hermione.jpg" alt="Hermione Granger">
+                    <h3>Hermione Granger</h3>
+                </div>
+
+                <div>
+                    <img src="images/ron.JPG" alt="Ron Weasley">
+                    <h3>Ron Weasley</h3>
+                </div>
+
+                <div>
+                    <img src="images/drago.jpg" alt="Drago Malefoy">
+                    <h3>Drago Malefoy</h3>
+                </div>
+
+                <div>
+                    <img src="images/dumbledore.jpg" alt="Albus Dumbledore">
+                    <h3>Albus Dumbledore</h3>
+                </div>
+
+                <div>
+                    <img src="images/rogue.jpg" alt="Severus Rogue">
+                    <h3>Severus Rogue</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="formulaire">
+            <h2>Deviens un sorcier</h2>
+
+            <form action="#" method="post" class="formulaire-inscription">
+                <div class="champ">
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex. Harry Potter" required>
+                </div>
+
+                <div class="champ">
+                    <label for="courriel">Adresse courriel :</label>
+                    <input type="email" id="courriel" name="courriel" placeholder="Ex. sorcier@exemple.ca" required>
+                </div>
+
+                <div class="champ">
+                    <label for="maison">Maison préférée :</label>
+                    <select id="maison" name="maison" required>
+                        <option value="">Choisir une maison</option>
+                        <option value="gryffondor">Gryffondor</option>
+                        <option value="serpentard">Serpentard</option>
+                        <option value="poufsouffle">Poufsouffle</option>
+                        <option value="serdaigle">Serdaigle</option>
+                    </select>
+                </div>
+
+                <div class="champ">
+                    <label for="motivation">Pourquoi souhaites-tu rejoindre Poudlard ?</label>
+                    <textarea id="motivation" name="motivation" rows="5"
+                        placeholder="Écris ta réponse ici..."></textarea>
+                </div>
+
+                <button type="submit">Envoyer ma candidature</button>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <h3>Les secrets de Poudlard</h3>
+
+        <div class="sources">
+            <h4>Sources</h4>
+
+            <p>Wikipedia</p>
+
+            <a href="https://www.harrypotter.com/">Site officiel de Harry Potter</a>
+            <a href="https://youtu.be/HgZZsnleZJQ">Bande-annonce</a>
+        </div>
+
+        <div class="reseaux-sociaux">
+            <h4>Réseaux sociaux</h4>
+
+            <a href="https://www.instagram.com/harrypotter/">
+    <ion-icon name="logo-instagram"></ion-icon>
+    Instagram
+</a>
+
+<a href="https://www.youtube.com/@harrypotter">
+    <ion-icon name="logo-youtube"></ion-icon>
+    YouTube
+</a>
+
+<a href="https://www.facebook.com/harrypotter/">
+    <ion-icon name="logo-facebook"></ion-icon>
+    Facebook
+</a>
+        </div>
+
+        <p>© 2026 - Les secrets de Poudlard</p>
+    </footer>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
